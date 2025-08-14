@@ -1,0 +1,252 @@
+<!-- Last updated - Peter Kona, 20/12/17 3.03pm -->
+<!DOCTYPE html>
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
+<!--[if IE 8]>         <html class="no-js lt-ie9"> <![endif]-->
+<!--[if gt IE 8]><!-->
+<html class="no-js">
+<!--<![endif]-->
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Pronunciation - The Māori Alphabet</title>
+    <meta name="description" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        /* Paste this css to your style sheet file or under head tag */
+        /* This only works with JavaScript,
+        if it's not present, don't show loader */
+        .no-js #loader {
+            display: none;
+        }
+
+        .js #loader {
+            display: block;
+            position: absolute;
+            left: 100px;
+            top: 0;
+        }
+
+        .se-pre-con {
+            position: fixed;
+            left: 0px;
+            top: 0px;
+            width: 100%;
+            height: 100%;
+            z-index: 9999999999999999;
+            background: url(/img/Preloader.gif) center no-repeat #fff;
+        }
+    </style>
+    <!-- Font Roboto --> 
+    <link href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i" rel="stylesheet">
+
+    <!-- Font Awesome --> 
+    <script defer src="https://use.fontawesome.com/releases/v5.0.9/js/all.js" integrity="sha384-8iPTk2s/jMVj81dnzb/iFR2sdA7u06vHJyyLlAd4snFpCl/SnyUjRrbdJsw1pGIl" crossorigin="anonymous"></script>
+
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.3.1/css/all.css" integrity="sha384-mzrmE5qonljUremFsqc01SB46JvROS7bZs3IO2EmfFsd15uHvIt+Y8vEf7N7fWAU" crossorigin="anonymous">
+
+    <!-- jQuery -->
+    <link rel="stylesheet" href="https://ajax.googleapis.com/ajax/libs/jqueryui/1.12.0/themes/smoothness/jquery-ui.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jqueryui/1.12.0/jquery-ui.min.js"></script>
+    <script src="js/jquery.ui.touch-punch.min.js"></script>
+
+    <!-- Custom JS -->
+    <script src="js/OP-default.js"></script>
+
+    <!-- CSS -->
+    <link href="css/animate.min.css" rel="stylesheet">
+    <link href="css/soundGrid.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+<link rel="stylesheet" href="bootstrap.css">
+<link rel="stylesheet" href="interactive.css"> <!-- yours last -->
+
+
+    <script>
+        $(window).load(function () {
+            // Animate loader off screen
+            $(".se-pre-con").fadeOut("slow");;
+        });
+    </script>
+</head>
+
+<body>
+    <div class="se-pre-con"></div>
+    <!--[if lt IE 7]>
+        <p class="browsehappy">You are using an <strong>outdated</strong> browser. Please <a href="http://browsehappy.com/">upgrade your browser</a> to improve your experience.</p>
+    <![endif]-->
+
+    <header>
+        <div class ="content-wrapper">
+            <h1>Pronunciation - The Māori Alphabet</h1>
+            <button class="headerButton">
+                <i class="fas fa-question-circle"></i>
+            </button>
+        </div>
+    </header>
+
+     <div id="intro-page">
+        <div class="modal">
+               <img class="modal-bg" src="img/Circle.png" alt="background">
+                <i class="fa fa-play-circle modal-audio-icon" onclick="document.getElementById('modal-audio').play()" aria-hidden="true"></i>
+<!-- Hidden audio element -->
+<audio id="modal-audio" src="media/modal-audio.mp3"></audio>
+
+            <p>Click on each letter of the Māori alphabet to hear the correct pronunciation.</p>
+
+                <p>
+                Try and pronounce each letter correctly. Feel free to return to this activity as many times as you like until you feel comfortable pronouncing Te Arapū Māori, the Māori alphabet.</p>
+
+            <button class="defaultBtn">Start</button>
+        </div>
+    </div>
+
+    <div class="wrapper">
+        <div class="tooltip">
+            <img src="img/tooltipPointer.png">
+        
+        </div>
+
+        <div class="menu row">
+
+        <audio id="audio1" src="media/A.mp3"></audio>
+        <audio id="audio2" src="media/KA1-M1-10-VB-Audio06-AA.mp3"></audio>
+        <audio id="audio3" src="media/E.mp3"></audio>
+        <audio id="audio4" src="media/KA1-M1-10-VB-Audio12-EE.mp3"></audio>
+        <audio id="audio5" src="media/H.mp3"></audio>
+        <audio id="audio6" src="media/I.mp3"></audio>
+        <audio id="audio7" src="media/KA1-M1-10-VB-Audio18-II.mp3"></audio>
+        <audio id="audio8" src="media/K.mp3"></audio>
+        <audio id="audio9" src="media/M.mp3"></audio>
+        <audio id="audio10" src="media/KA1-M1-05-Audio16-Alphbt_N.mp3"></audio>
+        <audio id="audio11" src="media/KA1-M1-05-Audio17-Alphbt_NG.mp3"></audio>
+        <audio id="audio12" src="media/O.mp3"></audio>
+        <audio id="audio13" src="media/KA1-M1-10-VB-Audio24-OO.mp3"></audio>
+        <audio id="audio14" src="media/P.mp3"></audio>
+        <audio id="audio15" src="media/R.mp3"></audio>
+        <audio id="audio16" src="media/T.mp3"></audio>
+        <audio id="audio17" src="media/U.mp3"></audio>
+        <audio id="audio18" src="media/KA1-M1-10-VB-Audio30-UU.mp3"></audio>
+        <audio id="audio19" src="media/W.mp3"></audio>
+        <audio id="audio20" src="media/WH.mp3"></audio>
+        
+        <div class="row grid-container">
+
+            <button data-id="audio1" class="sound grid-item ">
+                <h3>A</h3>
+            </button>
+
+            <button data-id="audio2" class="sound grid-item">
+                <h3>ā</h3>
+            </button>
+
+            <button data-id="audio3" class="sound grid-item">
+                <h3>E</h3>
+            </button>
+
+            <button data-id="audio4" class="sound grid-item">
+                <h3>ē</h3>
+            </button>
+
+            <button data-id="audio5" class="sound grid-item">
+                <h3>H</h3>
+            </button>
+
+            <button data-id="audio6" class="sound grid-item">
+                <h3>I</h3>
+            </button>
+
+            <button data-id="audio7" class="sound grid-item">
+                <h3>ī</h3>
+            </button>
+
+            <button data-id="audio8" class="sound grid-item">
+                <h3>K</h3>
+            </button>
+
+            <button data-id="audio9" class="sound grid-item">
+                <h3>M</h3>
+            </button>
+
+            <button data-id="audio10" class="sound grid-item">
+                <h3>N</h3>
+            </button>
+
+            <button data-id="audio11" class="sound grid-item">
+                <h3>ng</h3>
+            </button>
+
+            <button data-id="audio12" class="sound grid-item">
+                <h3>O</h3>
+            </button>
+
+            <button data-id="audio13" class="sound grid-item">
+                <h3>ō</h3>
+            </button>
+
+            <button data-id="audio14" class="sound grid-item">
+                <h3>P</h3>
+            </button>
+
+            <button data-id="audio15" class="sound grid-item">
+                <h3>R</h3>
+            </button>
+
+            <button data-id="audio16" class="sound grid-item">
+                <h3>T</h3>
+            </button>
+
+             <button data-id="audio17" class="sound grid-item">
+                <h3>U</h3>
+            </button>
+
+            <button data-id="audio18" class="sound grid-item">
+                <h3>ū</h3>
+            </button>
+
+            <button data-id="audio19" class="sound grid-item">
+                <h3>W</h3>
+            </button>
+
+            <button data-id="audio20" class="sound grid-item">
+                <h3>wh</h3>
+            </button>
+
+        </div>
+    </div>
+    </div>
+    <!--  Modal scripts  -->
+    <script>
+            $(function () {
+
+                $('button').on('click', function () {
+                    var audioId = $(this).data('id');
+                    $('#' + audioId).get(0).play();
+                })
+
+            });
+        </script>
+        
+
+    <!-- Google Analytic -->
+    
+    <script>
+        (function (i, s, o, g, r, a, m) {
+            i['GoogleAnalyticsObject'] = r;
+            i[r] = i[r] || function () {
+                (i[r].q = i[r].q || []).push(arguments)
+            }, i[r].l = 1 * new Date();
+            a = s.createElement(o),
+                m = s.getElementsByTagName(o)[0];
+            a.async = 1;
+            a.src = g;
+            m.parentNode.insertBefore(a, m)
+        })(window, document, 'script', 'https://www.google-analytics.com/analytics.js', 'ga');
+
+        ga('create', 'UA-10957667-23', 'auto');
+        ga('send', 'pageview');
+    </script>
+</body>
+
+</html>

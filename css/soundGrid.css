@@ -1,0 +1,188 @@
+/*  Last updated - Peter Kona, 20/12/17 3.03pm  */
+.menu {
+    height: 100%;
+    top: 40px;
+
+    width: 100%;
+    min-height: 170px;
+    padding: 20px 10px 10px;
+    -webkit-box-sizing: border-box;
+    box-sizing: border-box;
+    z-index: 1;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    -ms-flex-wrap: wrap;
+    flex-wrap: wrap;
+    /* -webkit-box-shadow: 0 0 10px 0 rgba(0,0,0,0.4);
+    box-shadow: 0 0 10px 0 rgba(0,0,0,0.4); */
+}
+
+.grid-container {
+
+    /*width: 70%;
+    object-fit: cover;
+    /* display: grid; */
+    grid-template-columns: auto auto auto;
+    /* background-color: gray; */
+    /*padding: 40px;*/
+    z-index: 1;
+    color: white;
+    position: relative;
+    max-width: 960px;
+    margin-top: 50px;
+
+}
+
+button.grid-item {
+    border: 1px solid rgba(0, 0, 0, 0.8);
+    overflow: hidden;
+    border-radius: 5px;
+
+    color: white;
+    text-align: center;
+
+    z-index: 99;
+    width: 17%;
+    height: 84px;
+    margin: 3px;
+    cursor: pointer;
+}
+
+button.grid-item h3 {
+    text-transform: uppercase;
+    font-family: "Roboto", arial, helvetica, sans-serif;
+    font-size: 30px;
+
+    margin-top: 6px;
+    margin-bottom: 0px;
+}
+
+button.sound {
+    border: 1px solid rgba(0, 0, 0, 0.8);
+    background: #00686b;
+    color: #fff;
+
+    position: relative;
+    box-sizing: border-box;
+    transition: all 500ms ease;
+}
+
+button.sound:hover {
+    background: #2abbad;
+    color: white;
+}
+
+button.nosound {
+    border: none;
+    background: #ccc;
+    color: #555;
+    position: relative;
+    box-sizing: border-box;
+    transition: all 500ms ease;
+    text-shadow: none;
+    cursor: initial;
+}
+
+.hide {
+    display: none;
+}
+
+p {
+    font-size: 15px;
+    width: 100%;
+    margin-top: 0;
+}
+
+.tooltip {
+    background: #484C54;
+    font-size: 14px;
+    width: 175px;
+    font-size: 13px;
+    text-align: left;
+    border-radius: 4px;
+    padding: 10px;
+    position: absolute;
+    right: 10px;
+    top: 50px;
+    -webkit-box-shadow: 0 0 15px 0 rgba(0, 0, 0, 0.4);
+    box-shadow: 0 0 15px 0 rgba(0, 0, 0, 0.4);
+    z-index: 9999;
+    color: #fff;
+    -webkit-transform: scale(0);
+    -ms-transform: scale(0);
+    transform: scale(0);
+    opacity: 0;
+    -webkit-transform-origin: top right;
+    -ms-transform-origin: top right;
+    transform-origin: top right;
+    -webkit-transition: 0.2s;
+    -o-transition: 0.2s;
+    transition: 0.2s;
+}
+
+.tooltip.active {
+    -webkit-transform: scale(1);
+    -ms-transform: scale(1);
+    transform: scale(1);
+    opacity: 1;
+}
+
+.tooltip img {
+    position: absolute;
+    top: 0px;
+    right: 15px;
+    -webkit-transition: top 0.2s;
+    -o-transition: top 0.2s;
+    transition: top 0.2s;
+    -webkit-transition-delay: 0.2s;
+    -o-transition-delay: 0.2s;
+    transition-delay: 0.2s;
+}
+
+.tooltip.active img {
+    position: absolute;
+    top: -10px;
+    -webkit-transition-delay: 0.2s;
+    -o-transition-delay: 0.2s;
+    transition-delay: 0.2s;
+
+}
+
+@media only screen and (max-width: 800px) {
+
+}
+
+@media only screen and (max-width: 510px) {
+    .menu{
+        padding: 20px 5px;
+    }
+
+     .grid-container {
+        width: 100%;
+    }
+
+    button.grid-item{
+        margin: 2px;
+        height: 70px;
+    }
+
+    button.grid-item h3 {
+        font-size: 20px;
+    }
+
+    #intro-page h1 {
+        font-size: 20px;
+    }
+
+    #intro-page i {
+        margin-top: 10px;
+    }
+
+    #intro-page p {
+        margin-top: 0px;
+    }
+}
