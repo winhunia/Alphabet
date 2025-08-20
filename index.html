@@ -35,7 +35,7 @@
             width: 100%;
             height: 100%;
             z-index: 9999999999999999;
-            background: url(/img/Preloader.gif) center no-repeat #fff;
+            background: url(img/Preloader_3.gif) center no-repeat #fff;
         }
     </style>
     <!-- Font Roboto --> 
@@ -59,12 +59,11 @@
     <link href="css/animate.min.css" rel="stylesheet">
     <link href="css/soundGrid.css" rel="stylesheet">
     <link href="css/style.css" rel="stylesheet">
-<link rel="stylesheet" href="bootstrap.css">
-<link rel="stylesheet" href="interactive.css"> <!-- yours last -->
+
 
 
     <script>
-        $(window).load(function () {
+        $(window).on('load', function () {
             // Animate loader off screen
             $(".se-pre-con").fadeOut("slow");;
         });
@@ -91,7 +90,7 @@
                <img class="modal-bg" src="img/Circle.png" alt="background">
                 <i class="fa fa-play-circle modal-audio-icon" onclick="document.getElementById('modal-audio').play()" aria-hidden="true"></i>
 <!-- Hidden audio element -->
-<audio id="modal-audio" src="media/modal-audio.mp3"></audio>
+<audio id="modal-audio" src="media/A.mp3"></audio>
 
             <p>Click on each letter of the Māori alphabet to hear the correct pronunciation.</p>
 
@@ -219,12 +218,14 @@
     <!--  Modal scripts  -->
     <script>
             $(function () {
-
-                $('button').on('click', function () {
+                $('button.sound').on('click', function () {
                     var audioId = $(this).data('id');
-                    $('#' + audioId).get(0).play();
-                })
-
+                    if (!audioId) return;
+                    var el = document.getElementById(String(audioId));
+                    if (el && typeof el.play === 'function') {
+                        el.play();
+                    }
+                });
             });
         </script>
         
