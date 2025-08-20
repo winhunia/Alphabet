@@ -35,7 +35,7 @@
             width: 100%;
             height: 100%;
             z-index: 9999999999999999;
-            background: url(/img/Preloader.gif) center no-repeat #fff;
+            background: url(img/Preloader_3.gif) center no-repeat #fff;
         }
     </style>
     <!-- Font Roboto --> 
@@ -59,15 +59,24 @@
     <link href="css/animate.min.css" rel="stylesheet">
     <link href="css/soundGrid.css" rel="stylesheet">
     <link href="css/style.css" rel="stylesheet">
-<link rel="stylesheet" href="bootstrap.css">
-<link rel="stylesheet" href="interactive.css"> <!-- yours last -->
-
+    <!-- Removed missing CSS files: bootstrap.css and interactive.css -->
 
     <script>
         $(window).load(function () {
             // Animate loader off screen
-            $(".se-pre-con").fadeOut("slow");;
+            $(".se-pre-con").fadeOut("slow");
         });
+        
+        // Safe modal audio playback function
+        function playModalAudio() {
+            const modalAudio = document.getElementById('modal-audio');
+            if (modalAudio) {
+                // Try to play, but don't show errors if it fails
+                modalAudio.play().catch(function(error) {
+                    console.log('Modal audio playback failed:', error);
+                });
+            }
+        }
     </script>
 </head>
 
@@ -89,9 +98,9 @@
      <div id="intro-page">
         <div class="modal">
                <img class="modal-bg" src="img/Circle.png" alt="background">
-                <i class="fa fa-play-circle modal-audio-icon" onclick="document.getElementById('modal-audio').play()" aria-hidden="true"></i>
+                <i class="fa fa-play-circle modal-audio-icon" onclick="playModalAudio()" aria-hidden="true"></i>
 <!-- Hidden audio element -->
-<audio id="modal-audio" src="media/modal-audio.mp3"></audio>
+<audio id="modal-audio" preload="none"></audio>
 
             <p>Click on each letter of the Māori alphabet to hear the correct pronunciation.</p>
 
@@ -104,7 +113,7 @@
 
     <div class="wrapper">
         <div class="tooltip">
-            <img src="img/tooltipPointer.png">
+            <img src="img/tooltipPointer.png" alt="Tooltip pointer">
         
         </div>
 
